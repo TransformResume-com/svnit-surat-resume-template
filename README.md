@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/svnit-surat-resume-template?ref=github)
 
-![SVNIT Surat Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1b-a9e9-77cf-a6c8-114f06e0b52d/1796813331387.webp)
+![SVNIT Surat Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1b-a9e9-77cf-a6c8-114f06e0b52d/1796813331387.webp)
 
 [Download the sample PDF](svnit-surat-resume-template.pdf)
 
